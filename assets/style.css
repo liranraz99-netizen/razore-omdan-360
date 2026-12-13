@@ -197,3 +197,5 @@ legend{font-weight:700;color:var(--navy);padding:0 .4rem}
 .mt{margin-top:2rem}
 @media (max-width:640px){.svc-grid{grid-template-columns:1fr 1fr;gap:.75rem}.svc-grid .card{padding:1rem}.svc-grid .card p,.svc-grid .card .more{display:none}.svc-grid .card h3{font-size:1rem}.svc-grid .ico{width:36px;height:36px}}
 .bars::before,.bars::after{left:0;right:auto;transform-origin:50% 50%}
+
+.rz-logo{width:36px!important;height:36px!important;max-width:none!important;flex:none;display:inline-block;vertical-align:middle;margin-inline-end:8px;border-radius:9px}
